@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wholesale & Subscribe — Emilia's Graces</title>
+  <meta name="description" content="Partner with Emilia's Graces through wholesale programs or subscribe and save on your favorite gluten-free granolas." />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg eg-navbar" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Emilia's <span class="brand-accent">Graces</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link active" href="bundle.html">Build a Bundle</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero bg-parchment">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-7">
+            <span class="eyebrow">Wholesale &amp; Subscriptions</span>
+            <h1 class="page-hero-title">More Granola.<br /><em style="color:var(--magenta);">Less Work.</em></h1>
+            <p class="lead mt-3">
+              Whether you're stocking a campus dining hall or just never want to run out — we have a plan built for you.
+            </p>
+            <!-- Tab nav to jump between sections -->
+            <div class="page-tab-nav mt-4">
+              <a href="#subscribe" class="page-tab active">Subscribe &amp; Save</a>
+              <a href="#wholesale" class="page-tab">Wholesale</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         SUBSCRIBE & SAVE
+         ══════════════════════════════════════ -->
+    <section class="section-py" id="subscribe" style="background-color:var(--cream);">
+      <div class="container">
+
+        <div class="row justify-content-center text-center mb-5">
+          <div class="col-lg-6">
+            <span class="eyebrow">Subscribe &amp; Save</span>
+            <h2>Set It. Forget It.<br /><em style="color:var(--green);">Never Run Out.</em></h2>
+            <p class="lead mt-3">Choose your flavors, set your frequency, and save 15% on every order automatically.</p>
+          </div>
+        </div>
+
+        <!-- Step indicator -->
+        <div class="steps-row">
+          <div class="step-item step-active">
+            <div class="step-num">1</div>
+            <div class="step-label">Choose Flavors</div>
+          </div>
+          <div class="step-connector"></div>
+          <div class="step-item">
+            <div class="step-num">2</div>
+            <div class="step-label">Set Frequency</div>
+          </div>
+          <div class="step-connector"></div>
+          <div class="step-item">
+            <div class="step-num">3</div>
+            <div class="step-label">Subscribe &amp; Save</div>
+          </div>
+        </div>
+
+        <!-- Step 1: Flavor selection grid -->
+        <div class="sub-step-panel" id="substep1">
+          <div class="sub-step-title">Step 1 — Choose Your Flavors</div>
+          <p class="sub-step-sub">Pick as many flavors as you want. Subscription ships as one order.</p>
+
+          <div class="row g-3 mt-2">
+            <!-- Selectable flavor cards (compact) -->
+            <div class="col-6 col-md-4 col-lg-3" data-flavor="creme-brulee">
+              <div class="flavor-card" data-id="creme-brulee" data-price="11.04" data-name="Creme Brulee">
+                <div class="flavor-card-img">
+                  <img src="images/creme-brulee.png" alt="Creme Brulee" />
+                </div>
+                <div class="flavor-card-body">
+                  <div class="flavor-name">Creme Brulee</div>
+                  <div class="flavor-price">$11.04 <span class="flavor-save">Save 15%</span></div>
+                </div>
+                <div class="flavor-check">✓</div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="flavor-card" data-id="maple-cinnamon" data-price="11.04" data-name="Maple Cinnamon">
+                <div class="flavor-card-img">
+                  <img src="images/maple-cinnamon.png" alt="Maple Cinnamon" />
+                </div>
+                <div class="flavor-card-body">
+                  <div class="flavor-name">Maple Cinnamon</div>
+                  <div class="flavor-price">$11.04 <span class="flavor-save">Save 15%</span></div>
+                </div>
+                <div class="flavor-check">✓</div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="flavor-card" data-id="happy-hemp" data-price="11.89" data-name="Happy Hemp Heart">
+                <div class="flavor-card-img">
+                  <img src="images/happy-hemp.webp" alt="Happy Hemp" />
+                </div>
+                <div class="flavor-card-body">
+                  <div class="flavor-name">Happy Hemp Heart</div>
+                  <div class="flavor-price">$11.89 <span class="flavor-save">Save 15%</span></div>
+                </div>
+                <div class="flavor-check">✓</div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="flavor-card" data-id="maple-pecan" data-price="11.89" data-name="Maple Pecan">
+                <div class="flavor-card-img">
+                  <img src="images/maple-pecan.png" alt="Maple Pecan" />
+                </div>
+                <div class="flavor-card-body">
+                  <div class="flavor-name">Maple Pecan</div>
+                  <div class="flavor-price">$11.89 <span class="flavor-save">Save 15%</span></div>
+                </div>
+                <div class="flavor-check">✓</div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="flavor-card" data-id="health-nut" data-price="11.89" data-name="Health Nut">
+                <div class="flavor-card-img">
+                  <img src="images/health-nut.png" alt="Health Nut" />
+                </div>
+                <div class="flavor-card-body">
+                  <div class="flavor-name">Health Nut</div>
+                  <div class="flavor-price">$11.89 <span class="flavor-save">Save 15%</span></div>
+                </div>
+                <div class="flavor-check">✓</div>
+              </div>
+            </div>
+             <div class="col-6 col-md-4 col-lg-3">
+              <div class="flavor-card" data-id="health-nut" data-price="11.89" data-name="Health Nut">
+                <div class="flavor-card-img">
+                  <img src="images/health-nut.png" alt="Health Nut" />
+                </div>
+                <div class="flavor-card-body">
+                  <div class="flavor-name">Health Nut</div>
+                  <div class="flavor-price">$11.89 <span class="flavor-save">Save 15%</span></div>
+                </div>
+                <div class="flavor-check">✓</div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="flavor-card" data-id="health-nut" data-price="11.89" data-name="Health Nut">
+                <div class="flavor-card-img">
+                  <img src="images/health-nut.png" alt="Health Nut" />
+                </div>
+                <div class="flavor-card-body">
+                  <div class="flavor-name">Health Nut</div>
+                  <div class="flavor-price">$11.89 <span class="flavor-save">Save 15%</span></div>
+                </div>
+                <div class="flavor-check">✓</div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="flavor-card" data-id="health-nut" data-price="11.89" data-name="Health Nut">
+                <div class="flavor-card-img">
+                  <img src="images/health-nut.png" alt="Health Nut" />
+                </div>
+                <div class="flavor-card-body">
+                  <div class="flavor-name">Health Nut</div>
+                  <div class="flavor-price">$11.89 <span class="flavor-save">Save 15%</span></div>
+                </div>
+                <div class="flavor-check">✓</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="d-flex justify-content-end mt-4">
+            <button class="btn-eg btn-orange" onclick="goToStep(2)">Next: Set Frequency →</button>
+          </div>
+        </div>
+
+        <!-- Step 2: Frequency -->
+        <div class="sub-step-panel d-none" id="substep2">
+          <div class="sub-step-title">Step 2 — How Often?</div>
+          <p class="sub-step-sub">Choose a delivery frequency. Change or pause anytime.</p>
+
+          <div class="row g-3 mt-2">
+            <div class="col-sm-6 col-md-3">
+              <label class="freq-card">
+                <input type="radio" name="frequency" value="2weeks" />
+                <div class="freq-card-inner">
+                  <div class="freq-label">Every 2 Weeks</div>
+                  <div class="freq-desc">Great for heavy granola lovers</div>
+                </div>
+              </label>
+            </div>
+            <div class="col-sm-6 col-md-3">
+              <label class="freq-card freq-popular">
+                <input type="radio" name="frequency" value="monthly" checked />
+                <div class="freq-card-inner">
+                  <div class="freq-badge">Most Popular</div>
+                  <div class="freq-label">Monthly</div>
+                  <div class="freq-desc">Perfect for most households</div>
+                </div>
+              </label>
+            </div>
+            <div class="col-sm-6 col-md-3">
+              <label class="freq-card">
+                <input type="radio" name="frequency" value="6weeks" />
+                <div class="freq-card-inner">
+                  <div class="freq-label">Every 6 Weeks</div>
+                  <div class="freq-desc">Ideal for lighter use</div>
+                </div>
+              </label>
+            </div>
+            <div class="col-sm-6 col-md-3">
+              <label class="freq-card">
+                <input type="radio" name="frequency" value="quarterly" />
+                <div class="freq-card-inner">
+                  <div class="freq-label">Quarterly</div>
+                  <div class="freq-desc">Stock up 4x per year</div>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div class="d-flex justify-content-between mt-4">
+            <button class="btn-eg btn-brown" onclick="goToStep(1)">← Back</button>
+            <button class="btn-eg btn-orange" onclick="goToStep(3)">Next: Review &amp; Subscribe →</button>
+          </div>
+        </div>
+
+        <!-- Step 3: Review + CTA -->
+        <div class="sub-step-panel d-none" id="substep3">
+          <div class="sub-step-title">Step 3 — Review Your Subscription</div>
+
+          <div class="row g-4 mt-2">
+            <div class="col-lg-7">
+              <div class="sub-review-box">
+                <div class="srb-row srb-header">
+                  <span>Your Flavors</span>
+                  <span>Price / bag</span>
+                </div>
+                <div id="srb-items">
+                  <!-- Populated by JS -->
+                  <div class="srb-empty">No flavors selected yet. Go back and choose some.</div>
+                </div>
+                <div class="srb-divider"></div>
+                <div class="srb-row srb-total">
+                  <span>Monthly Total</span>
+                  <span id="srb-total">$0.00</span>
+                </div>
+                <div class="srb-row srb-save" id="srb-save-row">
+                  <span>You save</span>
+                  <span id="srb-save" style="color:var(--green);font-weight:600;">$0.00</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <div class="sub-perks-box">
+                <div class="spb-title">Subscription perks</div>
+                <ul class="spb-list">
+                  <li><span class="spb-icon" style="color:var(--green);">✓</span> 15% off every order</li>
+                  <li><span class="spb-icon" style="color:var(--green);">✓</span> Free shipping on all sub orders</li>
+                  <li><span class="spb-icon" style="color:var(--green);">✓</span> Pause or cancel anytime</li>
+                  <li><span class="spb-icon" style="color:var(--green);">✓</span> Swap flavors between deliveries</li>
+                  <li><span class="spb-icon" style="color:var(--green);">✓</span> Early access to new flavors</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="d-flex justify-content-between mt-4">
+            <button class="btn-eg btn-brown" onclick="goToStep(2)">← Back</button>
+            <button class="btn-eg btn-magenta btn-lg">Subscribe Now →</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         WHOLESALE
+         ══════════════════════════════════════ -->
+    <section class="wholesale-section section-py" id="wholesale">
+      <div class="container" style="position:relative;z-index:1;">
+
+        <div class="row justify-content-center text-center mb-5">
+          <div class="col-lg-6">
+            <span class="eyebrow eyebrow-light">Wholesale Program</span>
+            <h2 style="color:var(--white);">Partner With Us</h2>
+            <p class="lead-white mt-3">
+              Built for campus dining programs, co-ops, gyms, and specialty retailers. Flexible tiers, reliable fulfillment, and a direct line to Emilia.
+            </p>
+          </div>
+        </div>
+
+        <!-- Tier cards -->
+        <div class="row g-4 mb-5">
+
+          <!-- Tier 1 -->
+          <div class="col-md-4">
+            <div class="tier-card">
+              <div class="tier-header">
+                <div class="tier-name">Starter</div>
+                <div class="tier-min">Min. 12 cases / order</div>
+              </div>
+              <div class="tier-price">10% <span class="tier-price-label">off retail</span></div>
+              <ul class="tier-features">
+                <li><span class="ws-check">✓</span> All 5 flavors available</li>
+                <li><span class="ws-check">✓</span> Standard packaging</li>
+                <li><span class="ws-check">✓</span> 14-day fulfillment</li>
+                <li><span class="ws-check">✓</span> Allergen documentation</li>
+              </ul>
+              <button class="btn-eg btn-ghost w-100 mt-auto">Request Info</button>
+            </div>
+          </div>
+
+          <!-- Tier 2 -->
+          <div class="col-md-4">
+            <div class="tier-card tier-card-featured">
+              <div class="tier-featured-badge">Most Popular</div>
+              <div class="tier-header">
+                <div class="tier-name">Partner</div>
+                <div class="tier-min">Min. 36 cases / order</div>
+              </div>
+              <div class="tier-price">18% <span class="tier-price-label">off retail</span></div>
+              <ul class="tier-features">
+                <li><span class="ws-check">✓</span> All 5 flavors + seasonal</li>
+                <li><span class="ws-check">✓</span> Custom packaging option</li>
+                <li><span class="ws-check">✓</span> 10-day fulfillment</li>
+                <li><span class="ws-check">✓</span> Full allergen docs</li>
+                <li><span class="ws-check">✓</span> Dedicated account contact</li>
+              </ul>
+              <button class="btn-eg btn-orange w-100 mt-auto">Apply Now</button>
+            </div>
+          </div>
+
+          <!-- Tier 3 -->
+          <div class="col-md-4">
+            <div class="tier-card">
+              <div class="tier-header">
+                <div class="tier-name">Campus &amp; Institutional</div>
+                <div class="tier-min">Min. 100 cases / order</div>
+              </div>
+              <div class="tier-price">Custom <span class="tier-price-label">pricing</span></div>
+              <ul class="tier-features">
+                <li><span class="ws-check">✓</span> Fully custom mix</li>
+                <li><span class="ws-check">✓</span> Co-branded packaging</li>
+                <li><span class="ws-check">✓</span> Priority fulfillment</li>
+                <li><span class="ws-check">✓</span> Compliance paperwork</li>
+                <li><span class="ws-check">✓</span> On-site tasting available</li>
+              </ul>
+              <button class="btn-eg btn-ghost w-100 mt-auto">Get a Quote</button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Wholesale bundle builder -->
+        <div class="ws-bundle-builder">
+          <div class="wbb-header">
+            <div>
+              <div class="eyebrow eyebrow-light mb-1">Wholesale Bundle Builder</div>
+              <h3 style="color:var(--white);">Build Your First Order</h3>
+              <p style="color:rgba(255,255,255,0.65);font-size:var(--text-sm);margin-top:0.4rem;max-width:44ch;">
+                Select flavors and quantities. We'll follow up with a formal quote within 1 business day.
+              </p>
+            </div>
+            <div class="wbb-min-note" id="wbbminnote">
+              <div class="wbb-min-num" id="wbbcases">0</div>
+              <div class="wbb-min-label">cases selected<br /><span style="color:rgba(255,255,255,0.5);font-size:var(--text-xs);">Minimum 12 to request</span></div>
+            </div>
+          </div>
+
+          <div class="wbb-grid">
+            <div class="wbb-product" data-wid="creme-brulee" data-wname="Creme Brulee">
+              <img src="images/creme-brulee.png" alt="Creme Brulee" class="wbb-img" />
+              <div class="wbb-info">
+                <div class="wbb-name">Creme Brulee Granola</div>
+                <div class="wbb-unit">12 bags / case · $139.99/case</div>
+              </div>
+              <div class="wbb-qty-ctrl">
+                <button class="wbb-btn" onclick="wbbAdjust('creme-brulee',-1)">−</button>
+                <span class="wbb-qty" id="wqty-creme-brulee">0</span>
+                <button class="wbb-btn" onclick="wbbAdjust('creme-brulee',1)">+</button>
+              </div>
+            </div>
+            <div class="wbb-product" data-wid="maple-cinnamon" data-wname="Maple Cinnamon">
+              <img src="images/maple-cinnamon.png" alt="Maple Cinnamon" class="wbb-img" />
+              <div class="wbb-info">
+                <div class="wbb-name">Maple Cinnamon Granola</div>
+                <div class="wbb-unit">12 bags / case · $139.99/case</div>
+              </div>
+              <div class="wbb-qty-ctrl">
+                <button class="wbb-btn" onclick="wbbAdjust('maple-cinnamon',-1)">−</button>
+                <span class="wbb-qty" id="wqty-maple-cinnamon">0</span>
+                <button class="wbb-btn" onclick="wbbAdjust('maple-cinnamon',1)">+</button>
+              </div>
+            </div>
+            <div class="wbb-product" data-wid="happy-hemp" data-wname="Happy Hemp">
+              <img src="images/happy-hemp.webp" alt="Happy Hemp" class="wbb-img" />
+              <div class="wbb-info">
+                <div class="wbb-name">Happy Hemp Heart Granola</div>
+                <div class="wbb-unit">12 bags / case · $149.99/case</div>
+              </div>
+              <div class="wbb-qty-ctrl">
+                <button class="wbb-btn" onclick="wbbAdjust('happy-hemp',-1)">−</button>
+                <span class="wbb-qty" id="wqty-happy-hemp">0</span>
+                <button class="wbb-btn" onclick="wbbAdjust('happy-hemp',1)">+</button>
+              </div>
+            </div>
+            <div class="wbb-product" data-wid="maple-pecan" data-wname="Maple Pecan">
+              <img src="images/maple-pecan.png" alt="Maple Pecan" class="wbb-img" />
+              <div class="wbb-info">
+                <div class="wbb-name">Maple Pecan Granola</div>
+                <div class="wbb-unit">12 bags / case · $149.99/case</div>
+              </div>
+              <div class="wbb-qty-ctrl">
+                <button class="wbb-btn" onclick="wbbAdjust('maple-pecan',-1)">−</button>
+                <span class="wbb-qty" id="wqty-maple-pecan">0</span>
+                <button class="wbb-btn" onclick="wbbAdjust('maple-pecan',1)">+</button>
+              </div>
+            </div>
+            <div class="wbb-product" data-wid="health-nut" data-wname="Health Nut">
+              <img src="images/health-nut.png" alt="Health Nut" class="wbb-img" />
+              <div class="wbb-info">
+                <div class="wbb-name">Health Nut Granola</div>
+                <div class="wbb-unit">12 bags / case · $149.99/case</div>
+              </div>
+              <div class="wbb-qty-ctrl">
+                <button class="wbb-btn" onclick="wbbAdjust('health-nut',-1)">−</button>
+                <span class="wbb-qty" id="wqty-health-nut">0</span>
+                <button class="wbb-btn" onclick="wbbAdjust('health-nut',1)">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="wbb-footer">
+            <div class="wbb-total-info">
+              <span style="color:rgba(255,255,255,0.6);font-size:var(--text-sm);">Estimated total</span>
+              <span class="wbb-total-amt" id="wbbtotal">$0.00</span>
+            </div>
+            <button class="btn-eg btn-orange btn-lg" id="wbbrequest" disabled>Request a Quote →</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FAQ strip -->
+    <section class="section-py-sm bg-linen">
+      <div class="container">
+        <div class="row justify-content-center mb-4">
+          <div class="col-lg-6 text-center">
+            <span class="eyebrow">Common Questions</span>
+            <h2 style="font-size:clamp(1.5rem,3vw,2.25rem);">Wholesale &amp; Subscription FAQ</h2>
+          </div>
+        </div>
+        <div class="row g-3 justify-content-center">
+          <div class="col-lg-8">
+            <div class="faq-accordion" id="faqAccordion">
+
+              <div class="faq-item">
+                <button class="faq-q" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="false">
+                  Can I mix flavors in a wholesale order?
+                </button>
+                <div class="collapse" id="faq1">
+                  <div class="faq-a">Yes — you can mix any combination of flavors per case. The minimum order applies to total cases, not per flavor.</div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-q" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false">
+                  How does the subscription work?
+                </button>
+                <div class="collapse" id="faq2">
+                  <div class="faq-a">You choose your flavors and delivery frequency. We charge your card automatically before each shipment. You can swap flavors, pause, or cancel anytime from your account dashboard.</div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-q" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false">
+                  Is wholesale only for large institutions?
+                </button>
+                <div class="collapse" id="faq3">
+                  <div class="faq-a">Not at all. Our Starter tier is designed for small cafes, boutique gyms, and independent grocers. The minimum is 12 cases per order — very accessible for most small businesses.</div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-q" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false">
+                  Do you offer custom labeling?
+                </button>
+                <div class="collapse" id="faq4">
+                  <div class="faq-a">Custom and co-branded packaging is available on our Partner and Campus tiers. Minimum quantities apply. Contact us directly to discuss your needs.</div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-q" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false">
+                  How long does wholesale fulfillment take?
+                </button>
+                <div class="collapse" id="faq5">
+                  <div class="faq-a">Standard orders ship within 10–14 business days. Partner and Campus tier accounts receive priority fulfillment with faster lead times we'll agree on at onboarding.</div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="section-py-sm bg-magenta-tint">
+      <div class="container">
+        <div class="row align-items-center justify-content-between g-4">
+          <div class="col-lg-6">
+            <span class="eyebrow">Still Have Questions?</span>
+            <h2 style="font-size:clamp(1.5rem,3vw,2.25rem);">Talk Directly to Emilia</h2>
+            <p class="mt-2" style="max-width:44ch;">No sales reps, no automated forms. You'll hear back from Emilia personally within one business day.</p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <a href="/cdn-cgi/l/email-protection#a3cbc6cfcfcce3c6cecacfcac2d0c4d1c2c0c6d08dc0ccce" class="btn-eg btn-magenta btn-lg">
+              Email Us Directly
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="eg-footer" aria-label="Site footer">
+    <div class="container" style="position:relative;z-index:1;">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <div class="footer-brand-name">Emilia's <span class="accent">Graces</span></div>
+          <p class="footer-tagline">Small-batch, certified gluten-free granola made with whole ingredients and genuine care.</p>
+          <div class="social-row" aria-label="Social media links">
+            <a href="#" class="social-icon" aria-label="Instagram">📸</a>
+            <a href="#" class="social-icon" aria-label="Facebook">📘</a>
+            <a href="#" class="social-icon" aria-label="Pinterest">📌</a>
+          </div>
+          <div class="footer-gf-badge">🌾 Certified Gluten-Free</div>
+        </div>
+        <div class="col-sm-4 col-lg-2 offset-lg-1">
+          <div class="footer-col-title">Shop</div>
+          <ul class="footer-links">
+            <li><a href="products.html">All Products</a></li>
+            <li><a href="bundle.html">Build a Bundle</a></li>
+            <li><a href="bundle.html">Wholesale</a></li>
+            <li><a href="bundle.html#subscribe">Subscribe &amp; Save</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-4 col-lg-2">
+          <div class="footer-col-title">Company</div>
+          <ul class="footer-links">
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="about.html">Meet Emilia</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-4 col-lg-2">
+          <div class="footer-col-title">Info</div>
+          <ul class="footer-links">
+            <li><a href="#">Shipping &amp; Returns</a></li>
+            <li><a href="#">Allergen Info</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="footer-divider" />
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 footer-bottom-text">
+        <p class="mb-0">© 2024 Emilia's Graces. All rights reserved. Woman-Owned &amp; Small-Batch.</p>
+        <p class="mb-0">Made with 💛 — Gluten-Free Since Day One</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+
+    // ── Subscription steps ─────────────────────────────
+    const selectedFlavors = {};
+
+    function goToStep(n) {
+      [1,2,3].forEach(i => {
+        const el = document.getElementById('substep' + i);
+        el.classList.toggle('d-none', i !== n);
+      });
+      // Update step indicators
+      document.querySelectorAll('.step-item').forEach((el, idx) => {
+        el.classList.toggle('step-active', idx < n);
+        el.classList.toggle('step-complete', idx < n - 1);
+      });
+      if (n === 3) buildReview();
+    }
+
+    // Flavor card toggle
+    document.querySelectorAll('.flavor-card').forEach(card => {
+      card.addEventListener('click', () => {
+        const id    = card.dataset.id;
+        const price = parseFloat(card.dataset.price);
+        const name  = card.dataset.name;
+        card.classList.toggle('flavor-selected');
+        if (card.classList.contains('flavor-selected')) {
+          selectedFlavors[id] = { id, name, price };
+        } else {
+          delete selectedFlavors[id];
+        }
+      });
+    });
+
+    function buildReview() {
+      const container = document.getElementById('srb-items');
+      container.innerHTML = '';
+      let total = 0, savings = 0;
+      const flavors = Object.values(selectedFlavors);
+
+      if (flavors.length === 0) {
+        container.innerHTML = '<div class="srb-empty">No flavors selected. Go back and choose some.</div>';
+      } else {
+        flavors.forEach(f => {
+          const retail = (f.price / 0.85).toFixed(2);
+          total += f.price;
+          savings += (f.price / 0.85) - f.price;
+          const row = document.createElement('div');
+          row.className = 'srb-row';
+          row.innerHTML = `<span>${f.name}</span><span>$${f.price.toFixed(2)} <del style="color:var(--muted);font-size:0.8em;">$${retail}</del></span>`;
+          container.appendChild(row);
+        });
+      }
+      document.getElementById('srb-total').textContent = `$${total.toFixed(2)}`;
+      document.getElementById('srb-save').textContent  = `$${savings.toFixed(2)}`;
+    }
+
+    // ── Wholesale bundle builder ───────────────────────
+    const wbbState = {
+      'creme-brulee':   { price: 139.99, qty: 0 },
+      'maple-cinnamon': { price: 139.99, qty: 0 },
+      'happy-hemp':     { price: 149.99, qty: 0 },
+      'maple-pecan':    { price: 149.99, qty: 0 },
+      'health-nut':     { price: 149.99, qty: 0 },
+    };
+
+    function wbbAdjust(id, delta) {
+      wbbState[id].qty = Math.max(0, wbbState[id].qty + delta);
+      document.getElementById('wqty-' + id).textContent = wbbState[id].qty;
+      wbbUpdate();
+    }
+
+    function wbbUpdate() {
+      const totalCases = Object.values(wbbState).reduce((s, v) => s + v.qty, 0);
+      const totalAmt   = Object.values(wbbState).reduce((s, v) => s + v.qty * v.price, 0);
+      document.getElementById('wbbcases').textContent  = totalCases;
+      document.getElementById('wbbtotal').textContent  = `$${totalAmt.toFixed(2)}`;
+      document.getElementById('wbbrequest').disabled   = totalCases < 12;
+      const note = document.getElementById('wbbminnote');
+      note.classList.toggle('wbb-min-met', totalCases >= 12);
+    }
+
+    // Sticky navbar
+    const nav = document.querySelector('.eg-navbar');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 20);
+    }, { passive: true });
+
+    // Smooth scroll for page tab nav
+    document.querySelectorAll('.page-tab').forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth' });
+        document.querySelectorAll('.page-tab').forEach(t => t.classList.remove('active'));
+        link.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

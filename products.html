@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products — Emilia's Graces</title>
+  <meta name="description" content="Browse all five of Emilia's Graces certified gluten-free granola flavors. Small-batch, wholesome, and delicious." />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ==============================
+       NAVBAR
+       ============================== -->
+  <nav class="navbar navbar-expand-lg eg-navbar" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Emilia's <span class="brand-accent">Graces</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="bundle.html">Build a Bundle</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ==============================
+         PAGE HERO
+         ============================== -->
+    <section class="shop-hero bg-parchment" aria-label="Products page header">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-7">
+            <span class="eyebrow">The Full Collection</span>
+            <h1 style="font-size:clamp(2.2rem,5vw,3.8rem);font-family:var(--font-display);font-weight:900;letter-spacing:-0.03em;color:var(--ink);margin:0.5rem 0 0;">
+              Every Flavor.<br /><em style="color:var(--green);">Every Morning.</em>
+            </h1>
+            <p class="lead mt-3 mx-auto" style="max-width:48ch;">
+              Five certified gluten-free granolas, each made in small batches with real ingredients. No fillers, no shortcuts.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center gap-2 mt-4">
+              <span class="products-hero-badge">🚚 Free shipping over $40</span>
+              <span class="products-hero-badge">🌾 100% GF Kitchen</span>
+              <span class="products-hero-badge">📦 Ships in 2–3 days</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         FILTER BAR
+         ============================== -->
+  <div class="bg-cream" style="border-bottom:1px solid var(--linen);">
+  <div class="container">
+    <div class="d-flex align-items-center justify-content-between py-3">
+      <span style="font-family:var(--font-body);font-size:var(--text-xs);font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);">
+        Browse by Category
+      </span>
+      <button class="filter-toggle-btn" id="filterToggle" aria-expanded="false">
+        ☰ Filter
+      </button>
+    </div>
+    <div class="filter-bar" id="filterMenu" style="display:none;padding-top:0;padding-bottom:1rem;">
+      <button class="filter-btn active">All Flavors</button>
+      <button class="filter-btn">Classic</button>
+      <button class="filter-btn">Protein &amp; Wellness</button>
+      <button class="filter-btn">Nut-Forward</button>
+      <button class="filter-btn">Wholesale</button>
+    </div>
+  </div>
+</div>
+    <!-- ==============================
+         PRODUCT GRID
+         ============================== -->
+
+
+    <section class="shop-grid-section bg-cream" aria-labelledby="products-grid-title">
+      <div class="container">
+
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <h2 class="h5 mb-0" id="products-grid-title" style="color:var(--muted);font-family:var(--font-body);font-weight:400;">
+            Showing <strong style="color:var(--charcoal);">5 products</strong>
+          </h2>
+          <a href="bundle.html" class="btn-eg btn-magenta btn-sm">Build a Bundle →</a>
+        </div>
+
+        <div class="row g-4">
+
+          <!-- Creme Brulee -->
+          <div class="col-sm-6 col-lg-4">
+            <article class="shop-product-card">
+              <div class="shop-card-img">
+                <img src="images/creme-brulee.png" alt="Creme Brulee Granola — small-batch gluten-free" loading="lazy" />
+                <span class="shop-card-tag">Best Seller</span>
+              </div>
+              <div class="shop-card-body">
+                <div class="d-flex gap-2 mb-2">
+                  <span class="tag-pill gluten-free">Gluten-Free</span>
+                  <span class="tag-pill">Classic</span>
+                </div>
+                <h3>Creme Brulee Granola</h3>
+                <p>Caramelized vanilla and rich golden oats — breakfast that tastes like a reward. Made with pure vanilla extract and an artisan caramel finish.</p>
+                <select class="size-select" aria-label="Select size">
+                  <option>12 oz — Single Bag</option>
+                  <option>3-Pack (36 oz) — Save 10%</option>
+                  <option>6-Pack (72 oz) — Save 18%</option>
+                  <option>Bulk Case (24 bags) — Wholesale</option>
+                </select>
+                <div class="shop-card-footer">
+                  <span class="shop-price">$12.99</span>
+                  <button class="btn-add-cart" type="button">Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Maple Cinnamon -->
+          <div class="col-sm-6 col-lg-4">
+            <article class="shop-product-card">
+              <div class="shop-card-img">
+                <img src="images/maple-cinnamon.png" alt="Maple Cinnamon Granola — small-batch gluten-free" loading="lazy" />
+              </div>
+              <div class="shop-card-body">
+                <div class="d-flex gap-2 mb-2">
+                  <span class="tag-pill gluten-free">Gluten-Free</span>
+                  <span class="tag-pill">Classic</span>
+                </div>
+                <h3>Maple Cinnamon Granola</h3>
+                <p>Pure maple syrup and warm Ceylon cinnamon coat every golden cluster. The definitive everyday granola — cozy, versatile, and endlessly snackable.</p>
+                <select class="size-select" aria-label="Select size">
+                  <option>12 oz — Single Bag</option>
+                  <option>3-Pack (36 oz) — Save 10%</option>
+                  <option>6-Pack (72 oz) — Save 18%</option>
+                  <option>Bulk Case (24 bags) — Wholesale</option>
+                </select>
+                <div class="shop-card-footer">
+                  <span class="shop-price">$12.99</span>
+                  <button class="btn-add-cart" type="button">Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Happy Hemp Heart -->
+          <div class="col-sm-6 col-lg-4">
+            <article class="shop-product-card">
+              <div class="shop-card-img">
+                <img src="images/happy-hemp.webp" alt="Happy Hemp Heart Granola — small-batch gluten-free" loading="lazy" />
+                <span class="shop-card-tag" style="background:var(--green);">New</span>
+              </div>
+              <div class="shop-card-body">
+                <div class="d-flex gap-2 mb-2">
+                  <span class="tag-pill gluten-free">Gluten-Free</span>
+                  <span class="tag-pill">Protein</span>
+                </div>
+                <h3>Happy Hemp Heart Granola</h3>
+                <p>Nutty hemp hearts add a gentle protein boost and earthy depth to this wholesome blend. Lightly sweetened and perfectly balanced.</p>
+                <select class="size-select" aria-label="Select size">
+                  <option>12 oz — Single Bag</option>
+                  <option>3-Pack (36 oz) — Save 10%</option>
+                  <option>6-Pack (72 oz) — Save 18%</option>
+                  <option>Bulk Case (24 bags) — Wholesale</option>
+                </select>
+                <div class="shop-card-footer">
+                  <span class="shop-price">$13.99</span>
+                  <button class="btn-add-cart" type="button">Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Maple Pecan -->
+          <div class="col-sm-6 col-lg-4">
+            <article class="shop-product-card">
+              <div class="shop-card-img">
+                <img src="images/maple-pecan.png" alt="Maple Pecan Granola — small-batch gluten-free" loading="lazy" />
+                <span class="shop-card-tag" style="background:var(--magenta);">Fan Favorite</span>
+              </div>
+              <div class="shop-card-body">
+                <div class="d-flex gap-2 mb-2">
+                  <span class="tag-pill gluten-free">Gluten-Free</span>
+                  <span class="tag-pill">Nut-Forward</span>
+                </div>
+                <h3>Maple Pecan Granola</h3>
+                <p>Buttery pecans and pure maple syrup create a rich, crunchy experience. Indulgent enough for dessert, wholesome enough for breakfast.</p>
+                <select class="size-select" aria-label="Select size">
+                  <option>12 oz — Single Bag</option>
+                  <option>3-Pack (36 oz) — Save 10%</option>
+                  <option>6-Pack (72 oz) — Save 18%</option>
+                  <option>Bulk Case (24 bags) — Wholesale</option>
+                </select>
+                <div class="shop-card-footer">
+                  <span class="shop-price">$13.99</span>
+                  <button class="btn-add-cart" type="button">Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Health Nut -->
+          <div class="col-sm-6 col-lg-4">
+            <article class="shop-product-card">
+              <div class="shop-card-img">
+                <img src="images/health-nut.png" alt="Health Nut Granola — small-batch gluten-free" loading="lazy" />
+              </div>
+              <div class="shop-card-body">
+                <div class="d-flex gap-2 mb-2">
+                  <span class="tag-pill gluten-free">Gluten-Free</span>
+                  <span class="tag-pill">Wellness</span>
+                </div>
+                <h3>Health Nut Granola</h3>
+                <p>A wholesome blend of seeds, oats, and light natural sweeteners. Balanced nutrition and satisfying crunch for the health-forward morning.</p>
+                <select class="size-select" aria-label="Select size">
+                  <option>12 oz — Single Bag</option>
+                  <option>3-Pack (36 oz) — Save 10%</option>
+                  <option>6-Pack (72 oz) — Save 18%</option>
+                  <option>Bulk Case (24 bags) — Wholesale</option>
+                </select>
+                <div class="shop-card-footer">
+                  <span class="shop-price">$13.99</span>
+                  <button class="btn-add-cart" type="button">Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Discovery Sampler -->
+          <div class="col-sm-6 col-lg-4">
+            <article class="shop-product-card">
+              <div class="shop-card-img">
+                <img src="images/creme-brulee.png" alt="Discovery Sampler Pack — all five flavors" loading="lazy" />
+                <span class="shop-card-tag" style="background:var(--orange);">Best Value</span>
+              </div>
+              <div class="shop-card-body">
+                <div class="d-flex gap-2 mb-2">
+                  <span class="tag-pill gluten-free">Gluten-Free</span>
+                  <span class="tag-pill">Gift</span>
+                </div>
+                <h3>Discovery Sampler Pack</h3>
+                <p>One bag of each flavor — the easiest way to try everything and find your favorites before committing to a full bundle or subscription.</p>
+                <select class="size-select" aria-label="Select size">
+                  <option>5-Flavor Sampler (5 × 12 oz)</option>
+                </select>
+                <div class="shop-card-footer">
+                  <span class="shop-price">$59.99</span>
+                  <button class="btn-add-cart" type="button">Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+        </div><!-- end row -->
+      </div><!-- end container -->
+    </section>
+
+    <!-- ==============================
+         BUNDLE CTA STRIP
+         ============================== -->
+    <section class="wholesale-section" style="padding:3.5rem 0;" aria-label="Bundle and wholesale">
+      <div class="container" style="position:relative;z-index:1;">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-4">
+          <div>
+            <div class="eyebrow eyebrow-light mb-2">Subscribe, Bundle &amp; Wholesale</div>
+            <h2 style="color:var(--white);font-family:var(--font-display);font-size:clamp(1.4rem,3vw,1.9rem);font-weight:700;margin-bottom:0.5rem;letter-spacing:-0.02em;">
+              Need More Than a Single Bag?
+            </h2>
+            <p style="color:rgba(255,255,255,0.65);font-size:var(--text-sm);margin:0;max-width:520px;line-height:1.75;">
+              Build a custom bundle, set up a recurring subscription, or request wholesale pricing for your campus or business.
+            </p>
+          </div>
+          <a href="bundle.html" class="btn-eg btn-gold" style="white-space:nowrap;flex-shrink:0;">
+            Explore Bundles &amp; Wholesale →
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==============================
+       FOOTER
+       ============================== -->
+  <footer class="eg-footer" aria-label="Site footer">
+    <div class="container" style="position:relative;z-index:1;">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <div class="footer-brand-name">Emilia's <span class="accent">Graces</span></div>
+          <p class="footer-tagline">Small-batch, certified gluten-free granola made with whole ingredients and genuine care.</p>
+          <div class="social-row" aria-label="Social media links">
+            <a href="#" class="social-icon" aria-label="Instagram">📸</a>
+            <a href="#" class="social-icon" aria-label="Facebook">📘</a>
+            <a href="#" class="social-icon" aria-label="Pinterest">📌</a>
+          </div>
+          <div class="footer-gf-badge">🌾 Certified Gluten-Free</div>
+        </div>
+        <div class="col-sm-4 col-lg-2 offset-lg-1">
+          <div class="footer-col-title">Shop</div>
+          <ul class="footer-links">
+            <li><a href="products.html">All Products</a></li>
+            <li><a href="bundle.html">Build a Bundle</a></li>
+            <li><a href="bundle.html#wholesale">Wholesale</a></li>
+            <li><a href="bundle.html#subscribe">Subscribe &amp; Save</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-4 col-lg-2">
+          <div class="footer-col-title">Company</div>
+          <ul class="footer-links">
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="about.html">Meet Emilia</a></li>
+            <li><a href="about.html#wholesale">Wholesale</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-4 col-lg-2">
+          <div class="footer-col-title">Info</div>
+          <ul class="footer-links">
+            <li><a href="#">Shipping &amp; Returns</a></li>
+            <li><a href="#">Allergen Info</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="footer-divider" />
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 footer-bottom-text">
+        <p class="mb-0">© 2024 Emilia's Graces. All rights reserved. Woman-Owned &amp; Small-Batch.</p>
+        <p class="mb-0">Made with 💛 — Gluten-Free Since Day One</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+
+    const filterToggle = document.getElementById('filterToggle');
+    const filterMenu   = document.getElementById('filterMenu');
+    filterToggle.addEventListener('click', () => {
+    const open = filterMenu.style.display === 'none';
+    filterMenu.style.display = open ? 'flex' : 'none';
+    filterToggle.setAttribute('aria-expanded', open);
+    filterToggle.textContent = open ? '✕ Close' : '☰ Filter';
+  });
+    // Filter buttons — visual toggle only
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+
+    // Sticky navbar shadow
+    const nav = document.querySelector('.eg-navbar');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 20);
+    }, { passive: true });
+  </script>
+</body>
+</html>
